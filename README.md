@@ -32,7 +32,7 @@ The project explores AI decision-making and strategy optimization through turn-b
 ├── README.md
 ```
 
-##Main Components
+## Main Components
 
 Board System
 
@@ -54,6 +54,6 @@ App
 
 Main entry point for running the game.
 
-##Purpose
+## Purpose
 
 This project was developed to explore AI techniques in strategic games, focusing on heuristic evaluation, automated decision-making, and intelligent gameplay systems.
