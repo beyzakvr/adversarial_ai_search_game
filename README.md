@@ -1,29 +1,28 @@
-AI Board Game Project
+# AI Board Game
 
-A Python-based AI board game project implementing intelligent player strategies, heuristic evaluation algorithms, and game runtime management.
-The project explores artificial intelligence concepts in turn-based games through decision-making systems, board state evaluation, and automated gameplay logic.
+A Python-based artificial intelligence board game project implementing intelligent player strategies, heuristic evaluation algorithms, and automated gameplay systems.  
+The project explores AI decision-making and strategy optimization through turn-based game mechanics and board state analysis.
 
-⸻
+## Features
 
-Features
+- AI-based player strategies
+- Heuristic board evaluation
+- Automated turn management
+- Board state analysis
+- Intelligent move selection
+- Runtime game control
 
-* AI-based player decision making
-* Heuristic evaluation functions
-* Turn-based game management
-* Board state representation
-* Automated gameplay logic
-* Runtime and move control systems
+## Technologies Used
 
-⸻
+- Python
+- Artificial Intelligence
+- Heuristic Search
+- Game Algorithms
+- Object-Oriented Programming
 
-Technologies Used
+## Project Structure
 
-* Python
-* Artificial Intelligence
-* Heuristic Search
-* Game Algorithms
-* Object-Oriented Programming
-
+```text
 ├── app.py
 ├── board.py
 ├── heuristics.py
@@ -31,41 +30,30 @@ Technologies Used
 ├── Runtime.py
 ├── requirements.txt
 ├── README.md
+```
 
----------------
-Main Components
+##Main Components
 
 Board System
 
-Handles the game board structure, state management, and move validation.
+Handles board state representation, move validation, and game logic.
 
 Heuristics
 
-Implements evaluation strategies used by AI players to analyze board states and make decisions.
+Implements evaluation strategies used by AI agents to determine optimal moves.
 
 Players
 
-Contains AI and player-related logic for automated gameplay behavior.
+Contains AI player behavior and automated decision-making systems.
 
 Runtime
 
-Controls the execution flow, turn management, and overall game runtime.
+Controls game execution flow and turn handling.
 
 App
 
-Main entry point for running and interacting with the game.
+Main entry point for running the game.
 
-⸻
+##Purpose
 
-Concepts Demonstrated
-
-* Artificial Intelligence in games
-* Heuristic evaluation
-* Decision-making algorithms
-* Game state management
-* Search and strategy implementation
-* Object-oriented programming
-
-Purpose
-
-This project was developed to explore AI techniques in board games, focusing on intelligent strategy development, heuristic evaluation, and automated decision-making systems.
+This project was developed to explore AI techniques in strategic games, focusing on heuristic evaluation, automated decision-making, and intelligent gameplay systems.
